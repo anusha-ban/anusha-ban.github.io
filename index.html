@@ -134,7 +134,7 @@ a{color:inherit}
   padding:2px 7px;margin-left:8px;text-decoration:none;
   display:inline-block;vertical-align:2px;white-space:nowrap;border-bottom-width:1px;
 }
-.stamp:hover,.stamp:focus-visible{background:var(--signal);color:var(--panel);border-color:var(--signal)}
+a.stamp:hover,a.stamp:focus-visible{background:var(--signal);color:var(--panel);border-color:var(--signal)}
 
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
 .cols h3{font-family:var(--data);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--signal);font-weight:500;margin:0 0 12px}
@@ -262,7 +262,7 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
         </dl>
       </aside>
       <div class="entry">
-        <h2>Orbital Debris Mapping and Electrospray Thruster Characterisation</h2>
+        <h2>Orbital Debris Mapping, Field Ionization Thruster Modelling and Electrospray Thruster Characterization</h2>
         <p class="role">Graduate Student Researcher · University of Michigan</p>
         <p>
           During the summer, I worked on an object-oriented MATLAB orbit determination framework spanning
@@ -344,10 +344,34 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
         </div>
 
         <p>
-          Alongside this, as a side passion project, I manufacture solid tungsten electrospray
-          thruster emitters by electrochemical etching and investigate porous emitter
-          fabrication techniques aimed at long-duration emitter performance.
+          Alongside this, as a side passion project, I make externally wetted tungsten
+          electrospray emitters by hand. I electrochemically etch solid tungsten down to a sharp
+          tip, then shape and roughen the emitter surface so the ionic liquid propellant
+          can wet it and wick up toward the apex. I also tried applying the same process to
+          porous stainless steel rods, aiming at longer-lived emitters, but have not had success
+          with them yet.
         </p>
+
+        <div class="figpair figpair--tight">
+          <div class="fig fig--photo fig--natural">
+            <a href="emitter-smooth.jpg">
+              <img src="emitter-smooth.jpg" width="1400" height="786"
+                   alt="Silhouette of an electrochemically etched tungsten emitter under backlit magnification, tapering to a smooth rounded tip.">
+            </a>
+            <div class="figcap">
+              <span>Fig. 6 &mdash; Etched tungsten emitter before roughening and shaping.</span>
+            </div>
+          </div>
+          <div class="fig fig--photo fig--natural">
+            <a href="emitter-roughened.jpg">
+              <img src="emitter-roughened.jpg" width="1400" height="786"
+                   alt="Close-up silhouette of the same tungsten emitter tip after shaping and roughening.">
+            </a>
+            <div class="figcap">
+              <span>Fig. 7 &mdash; The same emitter after electrochemical shaping and surface roughening. Tip radius of curvature &asymp; 10 &micro;m.</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -382,7 +406,7 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
                    alt="Probability density of fractional energy loss for hydrogen ions passing through graphene foil, plotted for incidence angles from zero to thirty degrees over a histogram of the zero-degree case.">
             </a>
             <div class="figcap">
-              <span>Fig. 6 — Energy loss of H ions through graphene foil, TRIM. Mean ΔE/E₀ rises from 0.0122 at normal incidence to 0.0140 at 30°.</span>
+              <span>Fig. 8 — Energy loss of H ions through graphene foil, TRIM. Mean ΔE/E₀ rises from 0.0122 at normal incidence to 0.0140 at 30°.</span>
             </div>
           </div>
           <div class="fig fig--photo fig--natural">
@@ -391,7 +415,7 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
                    alt="Optical bench built from aluminium extrusion, with a laser projecting a red spot onto a plate mounted on a stage, and a handheld light meter reading out beside it.">
             </a>
             <div class="figcap">
-              <span>Fig. 7 — Microchannel plate alignment bench with laser and light sensor in frame.</span>
+              <span>Fig. 9 — Microchannel plate alignment bench with laser and light sensor in frame.</span>
             </div>
           </div>
         </div>
@@ -430,7 +454,7 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
                  alt="Two three-dimensional plots of plasma potential around a flat satellite body, shown side by side. A wake of depressed potential extends behind the spacecraft in each, larger in the second panel.">
           </a>
           <div class="figcap">
-            <span>Fig. 8 — Plasma potential around a satellite held at −50 V. (a) 400 km, (b) 700 km. ProPIC simulation output.</span>
+            <span>Fig. 10 — Plasma potential around a satellite held at −50 V. (a) 400 km, (b) 700 km. ProPIC simulation output.</span>
           </div>
         </div>
       </div>
@@ -458,7 +482,7 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
                      alt="NASA EMTG output showing a low-thrust Earth to Venus transfer. Concentric orbit traces with thrust vectors marked along the spiral, annotated with launch, begin spiral, and end spiral events.">
               </a>
               <div class="figcap">
-                <span>Fig. 9 — Earth–Venus low-thrust transfer, NASA EMTG simulation output. Launch 14 Jan 2032, Venus spiral complete 14 Jan 2036. Departure C3 1.314 km²/s², DLA 28.5°. Wet mass 3167 kg, 1735 kg at end of spiral.</span>
+                <span>Fig. 11 — Earth–Venus low-thrust transfer, NASA EMTG simulation output. Launch 14 Jan 2032, Venus spiral complete 14 Jan 2036. Departure C3 1.314 km²/s², DLA 28.5°. Wet mass 3167 kg, 1735 kg at end of spiral.</span>
               </div>
             </div>
           </li>
@@ -473,7 +497,7 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
                        alt="Three carbon nanotube emitters mounted alongside a Hall thruster on a stand inside a stainless steel vacuum chamber, with kapton-taped wiring and gas lines running to the feedthroughs.">
                 </a>
                 <div class="figcap">
-                  <span>Fig. 10 — Three-emitter CNT neutralizer configuration with the Hall thruster in vacuum chamber.</span>
+                  <span>Fig. 12 — Three-emitter CNT neutralizer configuration with the Hall thruster in vacuum chamber.</span>
                 </div>
               </div>
               <div class="fig fig--photo">
@@ -482,7 +506,7 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
                        alt="Ion Beam Dissipation System I designed being used in the vacuum chamber">
                 </a>
                 <div class="figcap">
-                  <span>Fig. 11 — Ion beam dissipation system, designed in SolidWorks and qualified for chamber operation.</span>
+                  <span>Fig. 13 — Ion beam dissipation system, designed in SolidWorks and qualified for chamber operation.</span>
                 </div>
               </div>
             </div>
@@ -497,7 +521,7 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
                      alt="Three-dimensional plot of a satellite orbit traced in red around a rendered Earth, axes labelled X, Y and Z position in metres in the Earth-centred inertial frame.">
               </a>
               <div class="figcap">
-                <span>Fig. 12 — Propagated orbit in the ECI frame, output from the MATLAB propagator.</span>
+                <span>Fig. 14 — Propagated orbit in the ECI frame, output from the MATLAB propagator.</span>
               </div>
             </div>
           </li>
@@ -516,6 +540,14 @@ footer{border-top:1px solid var(--rule);font-family:var(--data);font-size:11.5px
       </aside>
       <div class="entry">
         <ul class="stack">
+          <li>
+            <p class="cite">
+              <b>Banninthaya, A.</b> &amp; Jia-Richards, O.
+              Range- and range-rate-only initial orbit determination for low Earth orbit objects.
+              <i>Journal of Spacecraft and Rockets</i>, Technical Note, submitted 2026.
+              <span class="stamp">Under review</span>
+            </p>
+          </li>
           <li>
             <p class="cite">
               Di Fede, S., <b>Banninthaya, A.</b>, Huang, Z., Hu, Y., Elhadidi, B.,
